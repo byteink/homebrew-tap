@@ -17,13 +17,13 @@ class Bit < Formula
   # detected version appears in `bit version` output.
   #
   # Before `license`, which is the order `brew audit` requires.
-  version "0.48.0"
+  version "0.49.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/byteink/bit/releases/download/v0.48.0/bit-0.48.0-macos-aarch64.tar.xz"
-      sha256 "8e003db44e75620d68c4a219a634d39f4f003e4307d971e5594aac58e9a56680"
+      url "https://github.com/byteink/bit/releases/download/v0.49.0/bit-0.49.0-macos-aarch64.tar.xz"
+      sha256 "2181593495b3e063ac9594c2c081bd5c8d55ae8dacf8b617d824999e0e7a8bb6"
     end
     on_intel do
       odie "bit has no x86_64-macos build yet (see byteink/bit dist/README.md); Apple Silicon only for now"
