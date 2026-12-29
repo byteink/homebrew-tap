@@ -5,13 +5,13 @@
 class Ssd < Formula
   desc "Agentless remote deployment tool for Docker Compose stacks"
   homepage "https://github.com/byteink/ssd"
-  version "0.27.2"
+  version "0.27.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/byteink/ssd/releases/download/v0.27.2/ssd_Darwin_x86_64.tar.gz"
-      sha256 "ab3b8ba4cf3c5be869f8e12cf26a668956d92d7da5a9df5264f9ced228bb63b5"
+      url "https://github.com/byteink/ssd/releases/download/v0.27.3/ssd_Darwin_x86_64.tar.gz"
+      sha256 "47f9a7a1c26d05c94f2fc261edf0f4b62886becea25598f900beddb725246c20"
 
       define_method(:install) do
         bin.install "ssd"
@@ -19,8 +19,8 @@ class Ssd < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/byteink/ssd/releases/download/v0.27.2/ssd_Darwin_arm64.tar.gz"
-      sha256 "52512a72eb9848c933f0bc2c61c76c0261f4ede9f85b7a92bc021fdc98e56cb8"
+      url "https://github.com/byteink/ssd/releases/download/v0.27.3/ssd_Darwin_arm64.tar.gz"
+      sha256 "f8270b4c2ef41acc7019397dae37e22f4ba38a56ecaaa38d5ed25f94ea76dbbb"
 
       define_method(:install) do
         bin.install "ssd"
@@ -31,16 +31,16 @@ class Ssd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteink/ssd/releases/download/v0.27.2/ssd_Linux_x86_64.tar.gz"
-      sha256 "54312f70f56ba35992b928e1f9c25e6f2890547a17d56890118ba00c9b34798a"
+      url "https://github.com/byteink/ssd/releases/download/v0.27.3/ssd_Linux_x86_64.tar.gz"
+      sha256 "31f21a6faa37201f5aab80e18610cbe09bc35aeb723b081c62f2dab64a77989a"
       define_method(:install) do
         bin.install "ssd"
         (share/"ssd").install "skill"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteink/ssd/releases/download/v0.27.2/ssd_Linux_arm64.tar.gz"
-      sha256 "fef24cb483b86e6bfb5e76fe102dc621dabfc8fa65f40ee2060fbb9381950ee7"
+      url "https://github.com/byteink/ssd/releases/download/v0.27.3/ssd_Linux_arm64.tar.gz"
+      sha256 "7c46e08f4db0435b085b16d293d4302d857ce9a7eb406405118c7fe57524d686"
       define_method(:install) do
         bin.install "ssd"
         (share/"ssd").install "skill"
