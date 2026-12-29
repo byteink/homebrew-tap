@@ -7,24 +7,24 @@
 class Aish < Formula
   desc "AI shell assistant that turns natural language into shell commands"
   homepage "https://github.com/byteink/aish"
-  version "0.3.5"
+  version "0.3.6"
   license "Elastic-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/byteink/aish/releases/download/v0.3.5/aish_Darwin_arm64.tar.gz"
-      sha256 "d0d54858c42c6568acf5c84beb89450fbf7519819e445b543512e011b921bdf6"
+      url "https://github.com/byteink/aish/releases/download/v0.3.6/aish_Darwin_arm64.tar.gz"
+      sha256 "d037d6bb35a8f190a735ff9183d9aab052c68f2983e79add660e6d2d32e9fcce"
     end
     on_intel do
-      url "https://github.com/byteink/aish/releases/download/v0.3.5/aish_Darwin_x86_64.tar.gz"
-      sha256 "b614c55abf8cfdbc9b22285fca75479a435886afa2c11a8862843a6b2cb6f1ee"
+      url "https://github.com/byteink/aish/releases/download/v0.3.6/aish_Darwin_x86_64.tar.gz"
+      sha256 "fc73e40dd2d92fdd8ad97095f3979ab713b23a086cdbd6faffb553d6e5a74092"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/byteink/aish/releases/download/v0.3.5/aish_Linux_x86_64.tar.gz"
-      sha256 "484b161ccbc34281d0a69059e4fa0a8a46f7c32fca50194541a0eb415c4e293e"
+      url "https://github.com/byteink/aish/releases/download/v0.3.6/aish_Linux_x86_64.tar.gz"
+      sha256 "e30d97ce5643d6ddd634abcc76f95079eea4c636095d473ad9491b975173a6e2"
     end
   end
 
